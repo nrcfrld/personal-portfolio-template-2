@@ -206,7 +206,7 @@ PROJECTS = [
     {
         "name": "Hexchool",
         "category": "Coding LMS - Software Engineering Education",
-        "link": "hexschool.com",
+        "link": "hexchool.com",
         "image": "hexchool-thumbnail.webp",
         "summary": "Hexchool adalah platform LMS untuk pembelajaran software engineering, bootcamp, private course, manajemen materi, pembayaran, dan sertifikat.",
         "role": [

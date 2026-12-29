@@ -659,14 +659,70 @@ body.dialog-open {
 }
 
 /* Journey */
-.journey-item { margin-bottom: 60px; }
-.journey-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 15px;
+.journey-content { min-width: 0; }
+.journey-list { list-style: none; }
+
+.journey-group + .journey-group { margin-top: 80px; }
+
+.journey-group-title {
+    padding-bottom: 16px;
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 900;
+    text-transform: uppercase;
 }
-.journey-role { font-size: 1.5rem; font-weight: 900; text-transform: uppercase; }
+
+.journey-item {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px 32px;
+    align-items: baseline;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+}
+
+.journey-list .journey-item:last-child { border-bottom: 1px solid var(--border); }
+
+.journey-date {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.journey-role {
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.journey-org {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.journey-desc {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Current roles carry the most weight */
+.journey-group-current .journey-item { padding: 28px 0; }
+.journey-group-current .journey-role {
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+.journey-group-current .journey-org { margin-top: 8px; color: var(--text); font-size: 1rem; }
+
+@media (max-width: 1100px) {
+    .journey-item { grid-template-columns: 150px minmax(0, 1fr); }
+    .journey-desc { grid-column: 2; }
+}
 
 /* Contact */
 .contact-content { display: flex; flex-direction: column; gap: 20px; }
@@ -704,6 +760,8 @@ footer {
 }
 
 @media (max-width: 900px) {
+    /* Keep section labels clear of the fixed nav when jumping to an anchor */
+    html { scroll-padding-top: 40px; }
     section { grid-template-columns: 1fr; gap: 30px; padding: 60px 20px; }
     .hero { padding: 150px 20px 80px 20px; flex-direction: column-reverse; text-align: center; }
     .hero-image { flex: 0 0 auto; width: 100%; max-width: 300px; }
@@ -711,9 +769,6 @@ footer {
     .templates-intro { grid-template-columns: 1fr; gap: 24px; margin-bottom: 48px; }
     .templates-intro h2 { font-size: clamp(2.4rem, 12vw, 4.2rem); }
     .templates-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
-    .template-card,
-    .template-card-lead,
-    .template-card:nth-child(3) { grid-column: 1; }
     .template-info { align-items: flex-start; flex-direction: column; gap: 16px; }
     .template-dialog { width: calc(100% - 24px); max-height: calc(100vh - 24px); }
     .template-dialog-shell { max-height: calc(100vh - 24px); }
@@ -745,11 +800,6 @@ footer {
         gap: 5px;
     }
 
-    .journey-header {
-        flex-direction: column;
-        gap: 5px;
-    }
-
     .hero-actions {
         flex-direction: column;
         width: 100%;
@@ -771,6 +821,9 @@ footer {
 
 @media (max-width: 560px) {
     .templates-grid { grid-template-columns: 1fr; gap: 48px; }
+    .journey-group + .journey-group { margin-top: 56px; }
+    .journey-item { grid-template-columns: minmax(0, 1fr); }
+    .journey-desc { grid-column: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

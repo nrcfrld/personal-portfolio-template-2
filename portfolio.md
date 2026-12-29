@@ -251,12 +251,12 @@
 
 ## 5. Hexchool
 
-**Hexchool** adalah platform LMS untuk software engineering dan coding. Platform ini menjual course coding, bootcamp, dan private course, sekaligus membutuhkan manajemen konten pembelajaran, materi, sertifikat, dan pembayaran melalui payment gateway. Situs resminya ada di [hexschool.com](https://hexschool.com).
+**Hexchool** adalah platform LMS untuk software engineering dan coding. Platform ini menjual course coding, bootcamp, dan private course, sekaligus membutuhkan manajemen konten pembelajaran, materi, sertifikat, dan pembayaran melalui payment gateway. Situs resminya ada di [hexchool.com](https://hexchool.com).
 
 ### Ringkasan
 
 - **Nama produk:** Hexchool
-- **Website:** [hexschool.com](https://hexschool.com)
+- **Website:** [hexchool.com](https://hexchool.com)
 - **Kategori:** LMS untuk software engineering
 - **Fokus utama:** Course delivery, bootcamp, private course, content management, certificate generation, dan payment processing
 - **Peran:** Fullstack / platform engineering

@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Theme Toggle Logic
     const themeToggleBtn = document.querySelector('.theme-toggle');
     const html = document.documentElement;
-    const themeIcon = document.getElementById('theme-icon');
 
     if (themeToggleBtn) {
         // Initialize theme based on preference or data attribute if we want to save it later
@@ -18,6 +17,8 @@ document.addEventListener('DOMContentLoaded', () => {
             
             html.setAttribute('data-theme', targetTheme);
             
+            // Lucide replaces the icon element on every render, so look it up each time
+            const themeIcon = document.getElementById('theme-icon');
             if (themeIcon) {
                 themeIcon.setAttribute('data-lucide', targetTheme === 'dark' ? 'sun' : 'moon');
                 if (typeof lucide !== 'undefined') {

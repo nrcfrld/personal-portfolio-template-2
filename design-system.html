@@ -7,6 +7,10 @@
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        .type-specimen { margin-bottom: 60px; }
+        .type-specimen-title { margin-bottom: 15px; font-size: 1.5rem; font-weight: 900; text-transform: uppercase; }
+    </style>
 </head>
 <body>
 
@@ -69,25 +73,19 @@
         <!-- Section: Typography -->
         <section id="typography">
             <div class="section-label">02 / Typography</div>
-            <div class="journey-content">
-                <div class="journey-item">
-                    <div class="journey-header">
-                        <span class="journey-role">Heading 1 (Hero)</span>
-                    </div>
+            <div>
+                <div class="type-specimen">
+                    <h2 class="type-specimen-title">Heading 1 (Hero)</h2>
                     <h1 style="font-size: clamp(3rem, 10vw, 6rem); font-weight: 900; line-height: 0.85; text-transform: uppercase; letter-spacing: -0.05em; margin-bottom: 20px;">Typography.</h1>
                     <p style="color: var(--muted);">Font: Inter, Weight: 900, Uppercase, Tight Letter Spacing.</p>
                 </div>
-                <div class="journey-item">
-                    <div class="journey-header">
-                        <span class="journey-role">Heading 3 (Section / Component)</span>
-                    </div>
+                <div class="type-specimen">
+                    <h2 class="type-specimen-title">Heading 3 (Section / Component)</h2>
                     <h3 style="font-size: 1.5rem; text-transform: uppercase; margin-bottom: 10px;">Subheading</h3>
                     <p style="color: var(--muted);">Font: Inter, Weight: 700/900, Uppercase.</p>
                 </div>
-                <div class="journey-item">
-                    <div class="journey-header">
-                        <span class="journey-role">Body Text</span>
-                    </div>
+                <div class="type-specimen">
+                    <h2 class="type-specimen-title">Body Text</h2>
                     <p style="font-size: 1rem; line-height: 1.4;">The quick brown fox jumps over the lazy dog. A minimalist approach to reading experiences.</p>
                     <br>
                     <p style="color: var(--muted);">Font: Inter, Weight: 400, Line-height: 1.4.</p>
@@ -119,13 +117,16 @@
                 <!-- Component: List Item -->
                 <div>
                     <h3 style="font-size: 1.5rem; text-transform: uppercase; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 10px;">List Item</h3>
-                    <div class="journey-item" style="margin-bottom: 0;">
-                        <div class="journey-header">
-                            <span class="journey-role">List Header</span>
+                    <ol class="journey-list">
+                        <li class="journey-item">
                             <span class="journey-date">Meta Data</span>
-                        </div>
-                        <p style="color: var(--muted);">Description of the list item goes here. Useful for experiences, education, or verbose skills.</p>
-                    </div>
+                            <div class="journey-title">
+                                <h4 class="journey-role">List Header</h4>
+                                <span class="journey-org">Organization</span>
+                            </div>
+                            <p class="journey-desc">Description of the list item goes here. Useful for experiences or education.</p>
+                        </li>
+                    </ol>
                 </div>
 
                 <!-- Component: Large Link -->
